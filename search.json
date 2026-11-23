@@ -1,73 +1,73 @@
 [
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "隱私權政策",
     "section": "",
-    "text": "Building a Neon Glow PPTX Template with Python\n\n\n\nskill-module\n\npptx\n\ndesign\n\n\n\n\nHow we created the Roadmap template using native PowerPoint a:glow XML — and what we learned about cross-renderer compatibility.\n\n\n\n\n\n\n2026年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n\n\n\n\n\n\n\nWhat is AI Operation?\n\n\n\nmethodology\n\nfundamentals\n\n\n\n\nAI Operation isn’t about model runtime — it’s about how humans design tasks, workflows, and roles to make AI a controllable partner.\n\n\n\n\n\n\n2025年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n無符合的項目"
+    "text": "最後更新：2026 年 11 月 23 日\n本政策說明 AI Cooperation（cooperation.tw）在你瀏覽網站、送出報名表單，以及我們使用自家的 YouTube 上傳工具時，會收集哪些資料、用在哪裡、保存多久，以及你可以行使的權利。"
   },
   {
-    "objectID": "blog/posts/what-is-ai-operation/index.html",
-    "href": "blog/posts/what-is-ai-operation/index.html",
-    "title": "What is AI Operation?",
-    "section": "",
-    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+    "objectID": "privacy.html#我們收集的資料",
+    "href": "privacy.html#我們收集的資料",
+    "title": "隱私權政策",
+    "section": "我們收集的資料",
+    "text": "我們收集的資料\n\n你主動提供的資料\n送出「課程試上報名」或「企業內訓洽詢」表單時，我們會收到你填寫的內容：\n\n課程試上報名：想試上的課程、稱呼、Email、電話（選填）、想解決的情境、得知課程的管道（選填）\n企業內訓洽詢：公司與部門、稱呼、Email、電話（選填）、想改善的工作流程、預計人數（選填）、希望的時程（選填）\n\n你寫信到 ai@cooperation.tw 或加入官方 LINE 帳號時，我們會收到你在信件或對話中提供的內容。\n\n\n瀏覽時自動產生的資料\n本站使用兩項分析工具，了解哪些內容有幫助、哪些頁面需要改善：\n\nGoogle Analytics 4：記錄造訪的頁面、停留時間、來源網站、大致地區、裝置與瀏覽器類型，以及報名按鈕的點擊\nMicrosoft Clarity：記錄頁面上的點擊、捲動與滑鼠移動，用來產生熱點圖與操作重播\n\n這兩項工具會在你的瀏覽器存放 cookie 來辨識同一次造訪。網站代管服務（GitHub Pages）與內容傳遞服務（Cloudflare）也會依其標準作業記錄連線的 IP 位址與時間。\n我們不會把分析資料與你在表單填寫的身分資料合併比對。"
   },
   {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
-    "href": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
-    "title": "What is AI Operation?",
-    "section": "",
-    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+    "objectID": "privacy.html#資料的用途",
+    "href": "privacy.html#資料的用途",
+    "title": "隱私權政策",
+    "section": "資料的用途",
+    "text": "資料的用途\n\n回覆你的洽詢，通知課程場次，寄送報名確認信\n規劃課程內容與企業內訓方案\n統計網站流量，改善頁面內容與操作流程\n\n我們不會把你的資料用於上述以外的目的，不會出售，也不會提供給第三方作行銷用途。"
   },
   {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
-    "href": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
-    "title": "What is AI Operation?",
-    "section": "What is AI Operation?",
-    "text": "What is AI Operation?\n\nAI Operation is a systematic approach to designing how humans, AI, and processes collaborate.\n\nIt encompasses three core dimensions:\n\n1. Task Design\nDecompose complex work into AI-processable steps. Define inputs, outputs, and quality standards for each step.\n\n\n2. Process Architecture\nDesign multi-step pipelines with AI execution steps and human review points. Manage state, handle errors, support iteration.\n\n\n3. Capability Evolution\nEncapsulate successful AI work patterns into reusable modules. Continuously update knowledge bases and quantify organizational AI maturity."
+    "objectID": "privacy.html#資料存放的位置與處理者",
+    "href": "privacy.html#資料存放的位置與處理者",
+    "title": "隱私權政策",
+    "section": "資料存放的位置與處理者",
+    "text": "資料存放的位置與處理者\n\n\n\n\n\n\n\n\n資料\n處理的服務\n用途\n\n\n\n\n表單內容\nGoogle Apps Script、Google 試算表\n接收並保存報名資料\n\n\n確認信與通知信\nGmail\n寄送報名確認與內部通知\n\n\n瀏覽分析\nGoogle Analytics 4、Microsoft Clarity\n流量統計與操作分析\n\n\n網站連線紀錄\nGitHub Pages、Cloudflare\n網站代管與傳遞\n\n\n\n這些服務的伺服器可能位於台灣以外的地區，資料會依各服務提供者的隱私權政策處理。能存取報名資料的只有 AI Cooperation 負責課程與洽詢的人員。"
   },
   {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#an-example",
-    "href": "blog/posts/what-is-ai-operation/index.html#an-example",
-    "title": "What is AI Operation?",
-    "section": "An Example",
-    "text": "An Example\nSuppose you need to create a presentation.\nWithout AI Operation: → Open ChatGPT, say “make me a presentation about XX” → Get a bunch of text → Manually paste into PowerPoint → Spend hours formatting\nWith AI Operation: → Planner Agent analyzes requirements, produces structured spec (deck_spec.json) → Worker Agent generates correctly formatted QMD based on spec and layout rules → Pipeline automatically builds template, renders, and postprocesses → Outputs a professionally styled PPTX\nThe difference isn’t AI’s capability — it’s operation design."
+    "objectID": "privacy.html#保存期間",
+    "href": "privacy.html#保存期間",
+    "title": "隱私權政策",
+    "section": "保存期間",
+    "text": "保存期間\n\n報名與洽詢資料：保存至相關課程或洽詢結束後兩年，之後刪除或去識別化\n瀏覽分析資料：依 Google Analytics 與 Microsoft Clarity 的預設保存期間\n\n你可以隨時要求提前刪除自己的報名資料。"
   },
   {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
-    "href": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
-    "title": "What is AI Operation?",
-    "section": "Want to Learn More?",
-    "text": "Want to Learn More?\n\nAI Operation Methodology — Methodology deep dive\nFive-Layer Framework — Five-layer architecture\nSkill Modules — See actual AI skill modules"
+    "objectID": "privacy.html#你的權利",
+    "href": "privacy.html#你的權利",
+    "title": "隱私權政策",
+    "section": "你的權利",
+    "text": "你的權利\n依個人資料保護法，你可以就自己的個人資料向我們提出下列請求：\n\n查詢或請求閱覽\n請求製給複製本\n請求補充或更正\n請求停止收集、處理或利用\n請求刪除\n\n請寫信到 ai@cooperation.tw，並說明你送出表單時使用的 Email。查詢、閱覽與複製本的請求，我們會在收到後十五日內回覆；補充、更正、停止利用與刪除的請求，會在三十日內回覆。\n不希望被分析工具記錄的話，可以在瀏覽器停用 cookie，或安裝 Google Analytics 不透露資訊瀏覽器外掛程式。停用後仍可正常瀏覽本站。"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "關於",
-    "section": "",
-    "text": "AI Cooperation 打造人機協作的基礎架構\n我們相信：當 AI 變得人人可用，能力的差距不在智慧，在協作的架構——知識怎麼累積、流程怎麼串接、產出怎麼把關。這個站陳列的每個專案、每門課，都是每天在真實運轉的工作系統；課堂上教的方法，就是這些系統的建造方法。"
+    "objectID": "privacy.html#youtube-上傳工具",
+    "href": "privacy.html#youtube-上傳工具",
+    "title": "隱私權政策",
+    "section": "YouTube 上傳工具",
+    "text": "YouTube 上傳工具\nAI Cooperation 有一個自用的工具「AI Cooperation Uploader」，用來把我們自己製作的影片上傳到 AI Cooperation 的 YouTube 頻道。這個工具不對外提供，使用者只有 AI Cooperation 自己。\n\n存取範圍：只使用 YouTube Data API 的上傳權限（youtube.upload），用途是把影片檔與標題、說明等資料上傳到 AI Cooperation 自己的頻道\n不會讀取、收集或保存其他 Google 使用者的資料\n不會把透過 Google API 取得的資料提供給第三方，也不會用於廣告或訓練人工智慧模型\n授權憑證只保存在 AI Cooperation 自有的電腦上\n\n這個工具對 Google API 所取得資料的使用與傳輸，遵守 Google API 服務使用者資料政策，包含其中的有限使用規定。這個工具透過 YouTube API 服務運作，相關行為同時受 YouTube 服務條款 與 Google 隱私權政策 規範。授權可以隨時在 Google 帳戶的安全性設定 撤銷。\n\nYouTube upload tool (English summary)\n“AI Cooperation Uploader” is an internal tool used only by AI Cooperation to upload our own videos to our own YouTube channel. It requests only the youtube.upload scope of the YouTube Data API. It does not read, collect, store or share any other Google user’s data, and data obtained through Google APIs is never sold, used for advertising, or used to train AI models. Its use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. The tool uses YouTube API Services; see the YouTube Terms of Service and the Google Privacy Policy. Access can be revoked at any time from the Google Account permissions page."
   },
   {
-    "objectID": "about.html#誰在教",
-    "href": "about.html#誰在教",
-    "title": "關於",
-    "section": "誰在教",
-    "text": "誰在教\n課程與企業內訓由陳重光主講——二十五年以上 IoT 與永續領域實務，站上陳列的系統由他與 AI 協作建造、每天實際使用。課堂上教的方法，就是這些系統的建造方法。"
+    "objectID": "privacy.html#兒童的隱私",
+    "href": "privacy.html#兒童的隱私",
+    "title": "隱私權政策",
+    "section": "兒童的隱私",
+    "text": "兒童的隱私\n本站的課程與內容以成年人為對象，我們不會刻意收集未滿十六歲者的個人資料。"
   },
   {
-    "objectID": "about.html#這個站有什麼",
-    "href": "about.html#這個站有什麼",
-    "title": "關於",
-    "section": "這個站有什麼",
-    "text": "這個站有什麼\n\n運行中的專案——教育課程、知識庫系統、研究工具、AI 基礎設施、資料應用五類，持續擴增\n課程——不需要程式背景，但需要理解每一步的機制邏輯\nBlog——工作方法與系統建造的紀錄"
+    "objectID": "privacy.html#政策的修訂",
+    "href": "privacy.html#政策的修訂",
+    "title": "隱私權政策",
+    "section": "政策的修訂",
+    "text": "政策的修訂\n本政策有修訂時，會在本頁更新內容與最後更新日期。涉及資料用途的重大變更，會在網站上公告。"
   },
   {
-    "objectID": "about.html#聯絡我們",
-    "href": "about.html#聯絡我們",
-    "title": "關於",
+    "objectID": "privacy.html#聯絡我們",
+    "href": "privacy.html#聯絡我們",
+    "title": "隱私權政策",
     "section": "聯絡我們",
-    "text": "聯絡我們\n\nEmail：ai@cooperation.tw\nGitHub：github.com/ai-cooperation\n\n課程洽詢、企業內訓、專案合作，來信即可。"
+    "text": "聯絡我們\n對本政策或個人資料的處理有疑問，請寫信到 ai@cooperation.tw。"
   },
   {
     "objectID": "blog/posts/roadmap-template-neon-glow/index.html",
@@ -124,6 +124,76 @@
     "title": "Building a Neon Glow PPTX Template with Python",
     "section": "Key Takeaway",
     "text": "Key Takeaway\nNative OOXML effects (a:glow, a:outerShdw) are powerful but renderer-dependent. If your output needs to look consistent across PowerPoint, LibreOffice, and Google Slides, use bordered hollow shapes rather than solid-fill shapes as glow carriers. The border gives renderers a clear edge to apply the glow effect to.\n\nView the Demo | Download PPTX | Source Code"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "關於",
+    "section": "",
+    "text": "AI Cooperation 打造人機協作的基礎架構\n我們相信：當 AI 變得人人可用，能力的差距不在智慧，在協作的架構——知識怎麼累積、流程怎麼串接、產出怎麼把關。這個站陳列的每個專案、每門課，都是每天在真實運轉的工作系統；課堂上教的方法，就是這些系統的建造方法。"
+  },
+  {
+    "objectID": "about.html#誰在教",
+    "href": "about.html#誰在教",
+    "title": "關於",
+    "section": "誰在教",
+    "text": "誰在教\n課程與企業內訓由陳重光主講——二十五年以上 IoT 與永續領域實務，站上陳列的系統由他與 AI 協作建造、每天實際使用。課堂上教的方法，就是這些系統的建造方法。"
+  },
+  {
+    "objectID": "about.html#這個站有什麼",
+    "href": "about.html#這個站有什麼",
+    "title": "關於",
+    "section": "這個站有什麼",
+    "text": "這個站有什麼\n\n運行中的專案——教育課程、知識庫系統、研究工具、AI 基礎設施、資料應用五類，持續擴增\n課程——不需要程式背景，但需要理解每一步的機制邏輯\nBlog——工作方法與系統建造的紀錄"
+  },
+  {
+    "objectID": "about.html#聯絡我們",
+    "href": "about.html#聯絡我們",
+    "title": "關於",
+    "section": "聯絡我們",
+    "text": "聯絡我們\n\nEmail：ai@cooperation.tw\nGitHub：github.com/ai-cooperation\n\n課程洽詢、企業內訓、專案合作，來信即可。"
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html",
+    "href": "blog/posts/what-is-ai-operation/index.html",
+    "title": "What is AI Operation?",
+    "section": "",
+    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
+    "href": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
+    "title": "What is AI Operation?",
+    "section": "",
+    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
+    "href": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
+    "title": "What is AI Operation?",
+    "section": "What is AI Operation?",
+    "text": "What is AI Operation?\n\nAI Operation is a systematic approach to designing how humans, AI, and processes collaborate.\n\nIt encompasses three core dimensions:\n\n1. Task Design\nDecompose complex work into AI-processable steps. Define inputs, outputs, and quality standards for each step.\n\n\n2. Process Architecture\nDesign multi-step pipelines with AI execution steps and human review points. Manage state, handle errors, support iteration.\n\n\n3. Capability Evolution\nEncapsulate successful AI work patterns into reusable modules. Continuously update knowledge bases and quantify organizational AI maturity."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#an-example",
+    "href": "blog/posts/what-is-ai-operation/index.html#an-example",
+    "title": "What is AI Operation?",
+    "section": "An Example",
+    "text": "An Example\nSuppose you need to create a presentation.\nWithout AI Operation: → Open ChatGPT, say “make me a presentation about XX” → Get a bunch of text → Manually paste into PowerPoint → Spend hours formatting\nWith AI Operation: → Planner Agent analyzes requirements, produces structured spec (deck_spec.json) → Worker Agent generates correctly formatted QMD based on spec and layout rules → Pipeline automatically builds template, renders, and postprocesses → Outputs a professionally styled PPTX\nThe difference isn’t AI’s capability — it’s operation design."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
+    "href": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
+    "title": "What is AI Operation?",
+    "section": "Want to Learn More?",
+    "text": "Want to Learn More?\n\nAI Operation Methodology — Methodology deep dive\nFive-Layer Framework — Five-layer architecture\nSkill Modules — See actual AI skill modules"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Building a Neon Glow PPTX Template with Python\n\n\n\nskill-module\n\npptx\n\ndesign\n\n\n\n\nHow we created the Roadmap template using native PowerPoint a:glow XML — and what we learned about cross-renderer compatibility.\n\n\n\n\n\n\n2026年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n\n\n\n\n\n\n\nWhat is AI Operation?\n\n\n\nmethodology\n\nfundamentals\n\n\n\n\nAI Operation isn’t about model runtime — it’s about how humans design tasks, workflows, and roles to make AI a controllable partner.\n\n\n\n\n\n\n2025年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n無符合的項目"
   },
   {
     "objectID": "projects/index.html",
