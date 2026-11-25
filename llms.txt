@@ -14,7 +14,7 @@
 - [AIoT 入門，從一顆門鈴按鍵開始](https://cooperation.tw/courses/aiot-button.html)（預約試上）: 給智慧家庭入門者的 AIoT 實作課：用現成模組把實體門鈴按鍵接上你的 AI 助手，按一下就通知家人、自動記錄到訪，不用焊接不用寫程式。
 - [遠距安心照護實作營](https://cooperation.tw/courses/remote-care.html)（預約試上）: 給家庭照顧者的智慧照護課程：用熱成像與門磁等低隱私感測，設計長輩活動異常提醒流程，不靠攝影機監看。
 - [毛孩健康觀察與智慧照護工作坊](https://cooperation.tw/courses/pet-health.html)（預約試上）: 給飼主的寵物健康觀察課程：用 AI 整理食品標籤、健檢報告與日常紀錄，建立可長期追蹤的毛孩健康檔案。
-- [我的家，裝修前先看見](https://cooperation.tw/courses/home-preview.html)（預約試上）: 給屋主與設計助理的課程：用自家空間照片生成多種裝修風格模擬圖，做出需求書與方案比較，跟設計師高效溝通。
+- [我的家，裝修前先看見](https://cooperation.tw/courses/home-preview.html)（預約試上）: 給屋主與設計助理的課程：用自家平面圖或空間照片生成多種裝修風格模擬圖，做出需求書與方案比較，跟設計師高效溝通。
 
 ### 工作與產業
 - [不會寫程式，也能打造自己的小系統](https://cooperation.tw/courses/no-code-system.html)（預約試上）: 給中小企業主與行政工作者的 AI 實作課：不寫程式，用 AI 做出可實測的訂購網頁與後台資料表，學會需求拆解與功能驗收。
