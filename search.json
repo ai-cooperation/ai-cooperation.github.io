@@ -1,131 +1,5 @@
 [
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Building a Neon Glow PPTX Template with Python\n\n\n\nskill-module\n\npptx\n\ndesign\n\n\n\n\nHow we created the Roadmap template using native PowerPoint a:glow XML — and what we learned about cross-renderer compatibility.\n\n\n\n\n\n\n2026年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n\n\n\n\n\n\n\nWhat is AI Operation?\n\n\n\nmethodology\n\nfundamentals\n\n\n\n\nAI Operation isn’t about model runtime — it’s about how humans design tasks, workflows, and roles to make AI a controllable partner.\n\n\n\n\n\n\n2025年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n無符合的項目"
-  },
-  {
-    "objectID": "blog/posts/what-is-ai-operation/index.html",
-    "href": "blog/posts/what-is-ai-operation/index.html",
-    "title": "What is AI Operation?",
-    "section": "",
-    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
-  },
-  {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
-    "href": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
-    "title": "What is AI Operation?",
-    "section": "",
-    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
-  },
-  {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
-    "href": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
-    "title": "What is AI Operation?",
-    "section": "What is AI Operation?",
-    "text": "What is AI Operation?\n\nAI Operation is a systematic approach to designing how humans, AI, and processes collaborate.\n\nIt encompasses three core dimensions:\n\n1. Task Design\nDecompose complex work into AI-processable steps. Define inputs, outputs, and quality standards for each step.\n\n\n2. Process Architecture\nDesign multi-step pipelines with AI execution steps and human review points. Manage state, handle errors, support iteration.\n\n\n3. Capability Evolution\nEncapsulate successful AI work patterns into reusable modules. Continuously update knowledge bases and quantify organizational AI maturity."
-  },
-  {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#an-example",
-    "href": "blog/posts/what-is-ai-operation/index.html#an-example",
-    "title": "What is AI Operation?",
-    "section": "An Example",
-    "text": "An Example\nSuppose you need to create a presentation.\nWithout AI Operation: → Open ChatGPT, say “make me a presentation about XX” → Get a bunch of text → Manually paste into PowerPoint → Spend hours formatting\nWith AI Operation: → Planner Agent analyzes requirements, produces structured spec (deck_spec.json) → Worker Agent generates correctly formatted QMD based on spec and layout rules → Pipeline automatically builds template, renders, and postprocesses → Outputs a professionally styled PPTX\nThe difference isn’t AI’s capability — it’s operation design."
-  },
-  {
-    "objectID": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
-    "href": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
-    "title": "What is AI Operation?",
-    "section": "Want to Learn More?",
-    "text": "Want to Learn More?\n\nAI Operation Methodology — Methodology deep dive\nFive-Layer Framework — Five-layer architecture\nSkill Modules — See actual AI skill modules"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "關於",
-    "section": "",
-    "text": "AI Cooperation 打造人機協作的基礎架構\n我們相信：當 AI 變得人人可用，能力的差距不在智慧，在協作的架構——知識怎麼累積、流程怎麼串接、產出怎麼把關。這個站陳列的每個專案、每門課，都是每天在真實運轉的工作系統；課堂上教的方法，就是這些系統的建造方法。"
-  },
-  {
-    "objectID": "about.html#誰在教",
-    "href": "about.html#誰在教",
-    "title": "關於",
-    "section": "誰在教",
-    "text": "誰在教\n課程與企業內訓由陳重光主講——二十五年以上 IoT 與永續領域實務，站上陳列的系統由他與 AI 協作建造、每天實際使用。課堂上教的方法，就是這些系統的建造方法。"
-  },
-  {
-    "objectID": "about.html#這個站有什麼",
-    "href": "about.html#這個站有什麼",
-    "title": "關於",
-    "section": "這個站有什麼",
-    "text": "這個站有什麼\n\n運行中的專案——教育課程、知識庫系統、研究工具、AI 基礎設施、資料應用五類，持續擴增\n課程——不需要程式背景，但需要理解每一步的機制邏輯\nBlog——工作方法與系統建造的紀錄"
-  },
-  {
-    "objectID": "about.html#聯絡我們",
-    "href": "about.html#聯絡我們",
-    "title": "關於",
-    "section": "聯絡我們",
-    "text": "聯絡我們\n\nEmail：ai@cooperation.tw\nGitHub：github.com/ai-cooperation\n\n課程洽詢、企業內訓、專案合作，來信即可。"
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "",
-    "text": "We needed a PPTX template inspired by modern SaaS dashboard aesthetics — dark backgrounds, neon glow effects, and a futuristic feel. The reference was an n8n 2026 roadmap infographic with fluorescent color accents on a deep navy background.\nThe question: Can PowerPoint natively render neon glow effects without resorting to raster images?"
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-challenge",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-challenge",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "",
-    "text": "We needed a PPTX template inspired by modern SaaS dashboard aesthetics — dark backgrounds, neon glow effects, and a futuristic feel. The reference was an n8n 2026 roadmap infographic with fluorescent color accents on a deep navy background.\nThe question: Can PowerPoint natively render neon glow effects without resorting to raster images?"
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-answer-aglow-xml",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-answer-aglow-xml",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "The Answer: a:glow XML",
-    "text": "The Answer: a:glow XML\nPowerPoint’s OOXML format supports a:glow inside a:effectLst on any shape’s spPr. This creates a soft halo around the shape’s border:\n&lt;a:effectLst&gt;\n  &lt;a:glow rad=\"75000\"&gt;\n    &lt;a:srgbClr val=\"4ECDC4\"&gt;\n      &lt;a:alpha val=\"40000\"/&gt;\n    &lt;/a:srgbClr&gt;\n  &lt;/a:glow&gt;\n&lt;/a:effectLst&gt;\nUsing python-pptx with lxml, we inject this XML into decorative shapes on each slide layout."
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#design-principle-frames-not-lines",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#design-principle-frames-not-lines",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "Design Principle: Frames, Not Lines",
-    "text": "Design Principle: Frames, Not Lines\nOur initial approach used solid-fill rectangles (add_rect) with a:glow. This worked in PowerPoint but had a problem: LibreOffice doesn’t render a:glow on solid-fill shapes accurately. The glow radius changes were nearly invisible in LibreOffice-exported PNGs.\nThe fix: replace all line/bar decorations with thin hollow rounded-rect frames (add_neon_frame). A neon frame is:\n\nNo fill (a:noFill)\nColored border (a:ln with a:solidFill)\nGlow on the border (a:glow in a:effectLst)\n\nLibreOffice renders glow on bordered shapes much more faithfully than on filled shapes."
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-roadmap-palette",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-roadmap-palette",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "The Roadmap Palette",
-    "text": "The Roadmap Palette\n\n\n\nElement\nColor\nHex\n\n\n\n\nBackground\nDeep navy gradient\n#0D1B2A → #1B2838\n\n\nTitles\nCoral\n#FF6B6B\n\n\nColumn headers\nGold\n#E8A838\n\n\nAccent / Frames\nTeal\n#4ECDC4\n\n\nBody text\nBright white\n#F0F0F0"
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#layout-decoration-rules",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#layout-decoration-rules",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "Layout Decoration Rules",
-    "text": "Layout Decoration Rules\nAll 7 Pandoc PPTX layouts use neon frames exclusively:\n\nSingle-content layouts (Title Slide, Title and Content, Section Header): Thin elongated frames mimicking decorative lines\nMulti-column layouts (Two Content, Comparison, Content with Caption): Normal-sized panel frames\n\nThis keeps the visual language consistent — every glowing element is structurally a frame."
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#png-export-pipeline",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#png-export-pipeline",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "PNG Export Pipeline",
-    "text": "PNG Export Pipeline\nFor the website showcase, we convert PPTX slides to PNG images:\n\nbuild_template_roadmap.py → template-roadmap.pptx\nquarto render → demo-roadmap.pptx\npostprocess_demo.py → fixes vertical centering\nLibreOffice headless → PDF\npdftoppm → individual PNG per slide (200 DPI)\n\nThis pipeline runs locally. The PNGs are committed to the website repo and displayed in a JavaScript-powered slide gallery with keyboard navigation."
-  },
-  {
-    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#key-takeaway",
-    "href": "blog/posts/roadmap-template-neon-glow/index.html#key-takeaway",
-    "title": "Building a Neon Glow PPTX Template with Python",
-    "section": "Key Takeaway",
-    "text": "Key Takeaway\nNative OOXML effects (a:glow, a:outerShdw) are powerful but renderer-dependent. If your output needs to look consistent across PowerPoint, LibreOffice, and Google Slides, use bordered hollow shapes rather than solid-fill shapes as glow carriers. The border gives renderers a clear edge to apply the glow effect to.\n\nView the Demo | Download PPTX | Source Code"
-  },
-  {
     "objectID": "privacy.html",
     "href": "privacy.html",
     "title": "隱私權政策",
@@ -194,6 +68,132 @@
     "title": "隱私權政策",
     "section": "聯絡我們",
     "text": "聯絡我們\n對本政策或個人資料的處理有疑問，請寫信到 ai@cooperation.tw。"
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "",
+    "text": "We needed a PPTX template inspired by modern SaaS dashboard aesthetics — dark backgrounds, neon glow effects, and a futuristic feel. The reference was an n8n 2026 roadmap infographic with fluorescent color accents on a deep navy background.\nThe question: Can PowerPoint natively render neon glow effects without resorting to raster images?"
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-challenge",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-challenge",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "",
+    "text": "We needed a PPTX template inspired by modern SaaS dashboard aesthetics — dark backgrounds, neon glow effects, and a futuristic feel. The reference was an n8n 2026 roadmap infographic with fluorescent color accents on a deep navy background.\nThe question: Can PowerPoint natively render neon glow effects without resorting to raster images?"
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-answer-aglow-xml",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-answer-aglow-xml",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "The Answer: a:glow XML",
+    "text": "The Answer: a:glow XML\nPowerPoint’s OOXML format supports a:glow inside a:effectLst on any shape’s spPr. This creates a soft halo around the shape’s border:\n&lt;a:effectLst&gt;\n  &lt;a:glow rad=\"75000\"&gt;\n    &lt;a:srgbClr val=\"4ECDC4\"&gt;\n      &lt;a:alpha val=\"40000\"/&gt;\n    &lt;/a:srgbClr&gt;\n  &lt;/a:glow&gt;\n&lt;/a:effectLst&gt;\nUsing python-pptx with lxml, we inject this XML into decorative shapes on each slide layout."
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#design-principle-frames-not-lines",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#design-principle-frames-not-lines",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "Design Principle: Frames, Not Lines",
+    "text": "Design Principle: Frames, Not Lines\nOur initial approach used solid-fill rectangles (add_rect) with a:glow. This worked in PowerPoint but had a problem: LibreOffice doesn’t render a:glow on solid-fill shapes accurately. The glow radius changes were nearly invisible in LibreOffice-exported PNGs.\nThe fix: replace all line/bar decorations with thin hollow rounded-rect frames (add_neon_frame). A neon frame is:\n\nNo fill (a:noFill)\nColored border (a:ln with a:solidFill)\nGlow on the border (a:glow in a:effectLst)\n\nLibreOffice renders glow on bordered shapes much more faithfully than on filled shapes."
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#the-roadmap-palette",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#the-roadmap-palette",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "The Roadmap Palette",
+    "text": "The Roadmap Palette\n\n\n\nElement\nColor\nHex\n\n\n\n\nBackground\nDeep navy gradient\n#0D1B2A → #1B2838\n\n\nTitles\nCoral\n#FF6B6B\n\n\nColumn headers\nGold\n#E8A838\n\n\nAccent / Frames\nTeal\n#4ECDC4\n\n\nBody text\nBright white\n#F0F0F0"
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#layout-decoration-rules",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#layout-decoration-rules",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "Layout Decoration Rules",
+    "text": "Layout Decoration Rules\nAll 7 Pandoc PPTX layouts use neon frames exclusively:\n\nSingle-content layouts (Title Slide, Title and Content, Section Header): Thin elongated frames mimicking decorative lines\nMulti-column layouts (Two Content, Comparison, Content with Caption): Normal-sized panel frames\n\nThis keeps the visual language consistent — every glowing element is structurally a frame."
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#png-export-pipeline",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#png-export-pipeline",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "PNG Export Pipeline",
+    "text": "PNG Export Pipeline\nFor the website showcase, we convert PPTX slides to PNG images:\n\nbuild_template_roadmap.py → template-roadmap.pptx\nquarto render → demo-roadmap.pptx\npostprocess_demo.py → fixes vertical centering\nLibreOffice headless → PDF\npdftoppm → individual PNG per slide (200 DPI)\n\nThis pipeline runs locally. The PNGs are committed to the website repo and displayed in a JavaScript-powered slide gallery with keyboard navigation."
+  },
+  {
+    "objectID": "blog/posts/roadmap-template-neon-glow/index.html#key-takeaway",
+    "href": "blog/posts/roadmap-template-neon-glow/index.html#key-takeaway",
+    "title": "Building a Neon Glow PPTX Template with Python",
+    "section": "Key Takeaway",
+    "text": "Key Takeaway\nNative OOXML effects (a:glow, a:outerShdw) are powerful but renderer-dependent. If your output needs to look consistent across PowerPoint, LibreOffice, and Google Slides, use bordered hollow shapes rather than solid-fill shapes as glow carriers. The border gives renderers a clear edge to apply the glow effect to.\n\nView the Demo | Download PPTX | Source Code"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "關於",
+    "section": "",
+    "text": "AI Cooperation 打造人機協作的基礎架構\n我們相信：當 AI 變得人人可用，能力的差距不在智慧，在協作的架構——知識怎麼累積、流程怎麼串接、產出怎麼把關。這個站陳列的每個專案、每門課，都是每天在真實運轉的工作系統；課堂上教的方法，就是這些系統的建造方法。"
+  },
+  {
+    "objectID": "about.html#誰在教",
+    "href": "about.html#誰在教",
+    "title": "關於",
+    "section": "誰在教",
+    "text": "誰在教\n課程與企業內訓由陳重光主講——二十五年以上 IoT 與永續領域實務，站上陳列的系統由他與 AI 協作建造、每天實際使用。課堂上教的方法，就是這些系統的建造方法。"
+  },
+  {
+    "objectID": "about.html#這個站有什麼",
+    "href": "about.html#這個站有什麼",
+    "title": "關於",
+    "section": "這個站有什麼",
+    "text": "這個站有什麼\n\n運行中的專案——教育課程、知識庫系統、研究工具、AI 基礎設施、資料應用五類，持續擴增\n課程——不需要程式背景，但需要理解每一步的機制邏輯\nBlog——工作方法與系統建造的紀錄"
+  },
+  {
+    "objectID": "about.html#聯絡我們",
+    "href": "about.html#聯絡我們",
+    "title": "關於",
+    "section": "聯絡我們",
+    "text": "聯絡我們\n\nEmail：ai@cooperation.tw\nGitHub：github.com/ai-cooperation\n\n課程洽詢、企業內訓、專案合作，來信即可。"
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html",
+    "href": "blog/posts/what-is-ai-operation/index.html",
+    "title": "What is AI Operation?",
+    "section": "",
+    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
+    "href": "blog/posts/what-is-ai-operation/index.html#a-question-you-may-not-have-considered",
+    "title": "What is AI Operation?",
+    "section": "",
+    "text": "When most people talk about AI, they talk about models, tools, and technology.\nBut the real question is: Can you work with AI?\nNot “can you write prompts,” but:\n\nCan you decompose a complex task into AI-executable steps?\nDo you know which parts to give AI and which to do yourself?\nCan you evaluate the quality of AI outputs?\nCan you design a process for AI to continuously improve?\n\nIf you find these questions hard to answer, what you need isn’t a better AI tool — what you need is AI Operation."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
+    "href": "blog/posts/what-is-ai-operation/index.html#what-is-ai-operation",
+    "title": "What is AI Operation?",
+    "section": "What is AI Operation?",
+    "text": "What is AI Operation?\n\nAI Operation is a systematic approach to designing how humans, AI, and processes collaborate.\n\nIt encompasses three core dimensions:\n\n1. Task Design\nDecompose complex work into AI-processable steps. Define inputs, outputs, and quality standards for each step.\n\n\n2. Process Architecture\nDesign multi-step pipelines with AI execution steps and human review points. Manage state, handle errors, support iteration.\n\n\n3. Capability Evolution\nEncapsulate successful AI work patterns into reusable modules. Continuously update knowledge bases and quantify organizational AI maturity."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#an-example",
+    "href": "blog/posts/what-is-ai-operation/index.html#an-example",
+    "title": "What is AI Operation?",
+    "section": "An Example",
+    "text": "An Example\nSuppose you need to create a presentation.\nWithout AI Operation: → Open ChatGPT, say “make me a presentation about XX” → Get a bunch of text → Manually paste into PowerPoint → Spend hours formatting\nWith AI Operation: → Planner Agent analyzes requirements, produces structured spec (deck_spec.json) → Worker Agent generates correctly formatted QMD based on spec and layout rules → Pipeline automatically builds template, renders, and postprocesses → Outputs a professionally styled PPTX\nThe difference isn’t AI’s capability — it’s operation design."
+  },
+  {
+    "objectID": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
+    "href": "blog/posts/what-is-ai-operation/index.html#want-to-learn-more",
+    "title": "What is AI Operation?",
+    "section": "Want to Learn More?",
+    "text": "Want to Learn More?\n\nAI Operation Methodology — Methodology deep dive\nFive-Layer Framework — Five-layer architecture\nSkill Modules — See actual AI skill modules"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Building a Neon Glow PPTX Template with Python\n\n\n\nskill-module\n\npptx\n\ndesign\n\n\n\n\nHow we created the Roadmap template using native PowerPoint a:glow XML — and what we learned about cross-renderer compatibility.\n\n\n\n\n\n\n2026年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n\n\n\n\n\n\n\nWhat is AI Operation?\n\n\n\nmethodology\n\nfundamentals\n\n\n\n\nAI Operation isn’t about model runtime — it’s about how humans design tasks, workflows, and roles to make AI a controllable partner.\n\n\n\n\n\n\n2025年1月30日\n\n\nAI Cooperation\n\n\n\n\n\n無符合的項目"
   },
   {
     "objectID": "projects/index.html",
